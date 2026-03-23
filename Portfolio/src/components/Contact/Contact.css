@@ -1,0 +1,550 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  margin: 80px 170px;
+}
+
+.contact-title {
+  position: relative;
+}
+
+.contact-title h1 {
+  padding: 0px 30px;
+  font-size: 80px;
+  font-weight: 600;
+}
+
+.contact-title img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.contact-section {
+  display: flex;
+  gap: 150px;
+}
+
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.contact-left h1 {
+  font-size: 80px;
+  font-weight: 700;
+  background: linear-gradient(270deg, #df8908 80%, #b415ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-left p {
+  max-width: 550px;
+  color: #d8d8d8;
+  font-size: 20px;
+  line-height: 35px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  color: #d8d8d8;
+  font-size: 22px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact-right {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 30px;
+}
+
+.contact-right label {
+  color: #d8d8d8;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.contact-right input {
+  border: none;
+  width: 700px;
+  height: 78px;
+  padding-left: 20px;
+  border-radius: 4px;
+  background: #32323c;
+  color: #a0a0a0;
+  font-family: Outfit;
+  font-size: 20px;
+}
+
+.contact-right textarea {
+  width: 650px;
+  border: none;
+  padding: 25px;
+  border-radius: 4px;
+  background: #32323c;
+  color: #a0a0a0;
+  font-family: Outfit;
+  font-size: 20px;
+}
+
+.contact-submit {
+  border: none;
+  color: white;
+  border-radius: 50px;
+  background: linear-gradient(264deg, #df8908 -5.09%, #b415ff 106.28%);
+  font-size: 22px;
+  padding: 20px 60px;
+  margin-bottom: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-submit:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+@media (min-width: 1400px) {
+  .contact {
+    margin: 90px 140px;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .contact-title h1 {
+    font-size: 88px;
+  }
+
+  .contact-title img {
+    width: 180px;
+    right: -25px;
+  }
+
+  .contact-section {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 90px;
+  }
+
+  .contact-left {
+    width: 42%;
+  }
+
+  .contact-left h1 {
+    font-size: 72px;
+    line-height: 1.1;
+  }
+
+  .contact-left p {
+    font-size: 22px;
+    line-height: 38px;
+    max-width: 100%;
+  }
+
+  .contact-details {
+    gap: 30px;
+    font-size: 24px;
+  }
+
+  .contact-detail {
+    gap: 18px;
+  }
+
+  .contact-detail img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .contact-right {
+    width: 58%;
+  }
+
+  .contact-right label {
+    font-size: 24px;
+  }
+
+  .contact-right input {
+    width: 100%;
+    height: 82px;
+    font-size: 22px;
+    box-sizing: border-box;
+  }
+
+  .contact-right textarea {
+    width: 100%;
+    font-size: 22px;
+    box-sizing: border-box;
+  }
+
+  .contact-submit {
+    padding: 18px 42px;
+    font-size: 24px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .contact {
+    margin: 80px 90px;
+    gap: 70px;
+    align-items: center;
+  }
+
+  .contact-title h1 {
+    font-size: 74px;
+  }
+
+  .contact-title img {
+    width: 155px;
+    right: -18px;
+  }
+
+  .contact-section {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 60px;
+  }
+
+  .contact-left {
+    width: 40%;
+  }
+
+  .contact-left h1 {
+    font-size: 60px;
+    line-height: 1.1;
+  }
+
+  .contact-left p {
+    font-size: 20px;
+    line-height: 34px;
+    max-width: 100%;
+  }
+
+  .contact-details {
+    gap: 24px;
+    font-size: 21px;
+  }
+
+  .contact-detail {
+    gap: 16px;
+  }
+
+  .contact-detail img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .contact-right {
+    width: 60%;
+  }
+
+  .contact-right label {
+    font-size: 21px;
+  }
+
+  .contact-right input {
+    width: 100%;
+    height: 74px;
+    font-size: 20px;
+    box-sizing: border-box;
+  }
+
+  .contact-right textarea {
+    width: 100%;
+    font-size: 20px;
+    box-sizing: border-box;
+  }
+
+  .contact-submit {
+    padding: 16px 38px;
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .contact {
+    margin: 70px 50px;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .contact-title h1 {
+    font-size: 62px;
+  }
+
+  .contact-title img {
+    width: 130px;
+    right: -12px;
+  }
+
+  .contact-section {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 36px;
+  }
+
+  .contact-left {
+    width: 40%;
+  }
+
+  .contact-left h1 {
+    font-size: 48px;
+    line-height: 1.1;
+  }
+
+  .contact-left p {
+    font-size: 17px;
+    line-height: 30px;
+    max-width: 100%;
+  }
+
+  .contact-details {
+    gap: 18px;
+    font-size: 17px;
+  }
+
+  .contact-detail {
+    gap: 12px;
+  }
+
+  .contact-detail img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .contact-right {
+    width: 60%;
+  }
+
+  .contact-right label {
+    font-size: 18px;
+  }
+
+  .contact-right input {
+    width: 100%;
+    height: 64px;
+    font-size: 17px;
+    box-sizing: border-box;
+  }
+
+  .contact-right textarea {
+    width: 100%;
+    font-size: 17px;
+    box-sizing: border-box;
+  }
+
+  .contact-submit {
+    padding: 15px 32px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 991px) {
+  .contact {
+    margin: 60px 24px;
+    gap: 50px;
+    align-items: center;
+  }
+
+  .contact-title h1 {
+    font-size: 48px;
+    padding: 0;
+  }
+
+  .contact-title img {
+    width: 105px;
+    right: -10px;
+  }
+
+  .contact-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .contact-left {
+    width: 100%;
+    text-align: center;
+  }
+
+  .contact-left h1 {
+    font-size: 42px;
+  }
+
+  .contact-left p {
+    font-size: 17px;
+    line-height: 29px;
+    max-width: 100%;
+  }
+
+  .contact-details {
+    gap: 18px;
+    font-size: 17px;
+    align-items: center;
+  }
+
+  .contact-detail {
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .contact-detail img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .contact-right {
+    width: 100%;
+  }
+
+  .contact-right label {
+    font-size: 18px;
+  }
+
+  .contact-right input {
+    width: 100%;
+    height: 60px;
+    font-size: 17px;
+    box-sizing: border-box;
+  }
+
+  .contact-right textarea {
+    width: 100%;
+    font-size: 17px;
+    box-sizing: border-box;
+  }
+
+  .contact-submit {
+    padding: 15px 32px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact {
+    margin: 50px 18px;
+    gap: 40px;
+  }
+
+  .contact-title h1 {
+    font-size: 40px;
+  }
+
+  .contact-title img {
+    width: 90px;
+  }
+
+  .contact-section {
+    gap: 32px;
+  }
+
+  .contact-left h1 {
+    font-size: 36px;
+  }
+
+  .contact-left p {
+    font-size: 15px;
+    line-height: 26px;
+  }
+
+  .contact-details {
+    font-size: 15px;
+    gap: 16px;
+  }
+
+  .contact-right label {
+    font-size: 16px;
+  }
+
+  .contact-right input {
+    height: 56px;
+    font-size: 16px;
+  }
+
+  .contact-right textarea {
+    font-size: 16px;
+  }
+
+  .contact-submit {
+    padding: 14px 28px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    margin: 40px 14px;
+    gap: 32px;
+  }
+
+  .contact-title h1 {
+    font-size: 32px;
+  }
+
+  .contact-title img {
+    width: 72px;
+    right: -6px;
+  }
+
+  .contact-section {
+    gap: 26px;
+  }
+
+  .contact-left h1 {
+    font-size: 30px;
+  }
+
+  .contact-left p {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .contact-details {
+    font-size: 14px;
+    gap: 14px;
+  }
+
+  .contact-detail img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .contact-right label {
+    font-size: 15px;
+  }
+
+  .contact-right input {
+    height: 52px;
+    font-size: 15px;
+  }
+
+  .contact-right textarea {
+    font-size: 15px;
+  }
+
+  .contact-submit {
+    padding: 13px 24px;
+    font-size: 15px;
+  }
+}
